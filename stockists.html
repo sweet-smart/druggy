@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOOD4ME · stockists</title>
+    <!-- Bootstrap CSS (only grid & utilities, but we include full for ease) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Poppins font (for h2 and general clean look) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+    <!-- external css (embedded in style tag for single file demo, but acts as external) -->
+    <link rel="stylesheet" href="/style.css">
+
+   
+    <!-- Navbar (Bootstrap, matches index.html) -->
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container-fluid px-4">
+            <!-- Logo -->
+            <h3 class="brand">GOOD4ME</h3>
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav menu-items">
+                    <li class="nav-item"><a class="nav-link" href="/index.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/shop.html">SHOP</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/stockists.html">STOCKISTS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/wholesale.html">WHOLESALE</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section with two flexboxes (using Bootstrap grid for responsiveness but custom flex inside) -->
+    <div class="container hero-section">
+        <div class="row align-items-center g-5">
+            <!-- LEFT FLEXBOX (col) -->
+            <div class="col-lg-6">
+                <div class="hero-left">
+                    <h2>Take Control<br>of your health</h2>
+                    <p class="mt-3">The Good4Me has been formulated based on scientific & traditional evidence</p>
+                    <p>Our vitamins are here and ready to boost your mood, immunity and overall well-being</p>
+                    <p>Made in New Zealand from local and imported ingredients.</p>
+                    <button class="btn-outline-custom">Browse our range</button>
+                </div>
+            </div>
+            <!-- RIGHT FLEXBOX (col) image -->
+            <div class="col-lg-6">
+                <div class="hero-right">
+                    <img src="/images/TAKE CONTROL OF YOUR HEALTH.png" 
+                         alt="Vibrant supplement bottles and natural ingredients" 
+                         class="img-fluid"
+                         loading="lazy">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- optional little footer for breathing (not necessary) -->
+    <div style="height: 20px;"></div>
+
+    <!-- Bootstrap JS (optional for interactivity, not required) --> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
